@@ -7,7 +7,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="[DARK_BANNER_URL]">
   <source media="(prefers-color-scheme: light)" srcset="[LIGHT_BANNER_URL]">
-  <img width="100%" src="./BeautyPlusCam_20261203113324493\_save.jpg" alt="GitHub Profile Banner">
+  <img width="100%" src=[beautypluscam\2026120311324493\save.jpg] 
 </picture>
 
 <br>
