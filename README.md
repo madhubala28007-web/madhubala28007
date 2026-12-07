@@ -62,7 +62,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="IMG_20261207_114711.jpg" width="400" alt="Profile Image">
+<img src="IMG_20261207_120327.jpg" width="350" alt="Profile Image">
 
 </td>
 </tr>
