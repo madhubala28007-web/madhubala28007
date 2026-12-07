@@ -7,7 +7,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="[DARK_BANNER_URL]">
   <source media="(prefers-color-scheme: light)" srcset="[LIGHT_BANNER_URL]">
-  <img width="100%" src="[DEFAULT_BANNER_URL]" alt="GitHub Profile Banner">
+  <img width="100%" src="[eee3ab14ad6a074b8de444d6832002feb4f7579d]" alt="GitHub Profile Banner">
 </picture>
 
 <br>
