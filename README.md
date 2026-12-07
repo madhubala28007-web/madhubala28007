@@ -47,14 +47,14 @@
 ### Hey! I'm [MADHUBALA M] 💕
 
 - 🎓 I'm a BCA Final year student.
-- 💻 I'm passionate about [Software Development, AI & Machine learning].
-- 🌱 Currently learning [Java , web Development].
-- 🧠 Exploring [Python for AI].
-- 🚀 Working on [Student at AVS college of Arts and sciene].
-- 🎯 My goal is to become a [software developer in a leading IT company].
-- 💬 Ask me about [python, machine learning ].
-- 📩 Reach me at [madhubala28007@gmail.com].
-- Additional noted [I Developed a Machine learning project using python]
+- 💻 I'm passionate about Software Development, AI & Machine learning.
+- 🌱 Currently learning - Java , web Development.
+- 🧠 Exploring  Python for AI.
+- 🚀 Working on Student at AVS college of Arts and sciene.
+- 🎯 My goal is to become a software developer in a leading IT company.
+- 💬 Ask me about python, machine learning.
+- 📩 Reach me at madhubala28007@gmail.com.
+- Additional noted I Developed a Machine learning project using python.
 
 **"Keep learning, keep growing, and keep creating!"** 🌸
 
