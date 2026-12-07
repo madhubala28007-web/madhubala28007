@@ -62,7 +62,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="BeautyPlusCam_20261203113324493_save.jpg" width="220" alt="Profile Image">
+<img src="BeautyPlusCam_20261203113324493_save.jpg" width="350" alt="Profile Image">
 
 </td>
 </tr>
